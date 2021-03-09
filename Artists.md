@@ -1,0 +1,1 @@
+![Artist page](https://github.com/manzikki/beauty/blob/master/img/b_artists.PNG)
