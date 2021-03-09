@@ -1,3 +1,8 @@
+This is the main page of the Beauty Parlor Demo Application, written by Marko Niinimaki <nn.nospam@mymail.com> 2020-2021.
+
 ![](https://raw.githubusercontent.com/manzikki/beauty/master/img/b_main.PNG)
-Beauty Parlor Demo Application.
+
+The page shows the bookings made by existing customers with existing beauticians. At the bottom of the page the user can add a booking by selecting the artist (beautician) and the client from the drop-down menus and entering a date and a time for the appointment.
+
+The menu bar on top of the page lets the user enter the Artist page (for managing artist information) and Customer page (for managing customer information).
 
