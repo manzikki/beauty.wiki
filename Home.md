@@ -6,5 +6,5 @@ The page shows the bookings made by existing customers with existing beauticians
 
 The menu bar on top of the page lets the user enter 1 [the Artist page](https://github.com/manzikki/beauty/wiki/Artists) (for managing artist information) and 2 the Customer page (for managing customer information).
 
-![classroom](https://raw.githubusercontent.com/manzikki/beauty/master/img/classroom.PNG)
+
 
